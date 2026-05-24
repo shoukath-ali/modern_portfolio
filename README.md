@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Modern Cinematic Portfolio
 
-## Getting Started
+A premium, immersive developer portfolio featuring a cinematic hero section with video background, Three.js particle effects, and smooth GSAP animations. Built with Next.js, React, and cutting-edge web technologies.
 
-First, run the development server:
+## 🎬 Features
+
+### Hero Section
+- **Video Background**: Fullscreen sticky hero with talking-head video as foreground
+- **Blurred Ambient Layer**: Dual-layer video system for depth and atmosphere
+- **Cinematic Overlays**: Dark gradient overlays for improved text readability
+- **Video Controls**: Play/pause and mute/unmute with glassmorphic buttons
+- **Sound Badge**: Animated "Tap for sound" indicator that auto-hides
+- **Smooth Animations**: GSAP-powered fade-in effects on page load
+- **Scroll Indicator**: Animated pulse line with smooth scroll navigation
+
+### Three.js Cinematic Layer
+- **Warm Particle System**: Orange + white glowing particles with additive blending
+- **Soft Bokeh Effect**: Blurred, dreamy atmosphere with depth
+- **Mouse Parallax**: Camera movement based on mouse position
+- **Sine-Wave Oscillation**: Floating motion for immersive feel
+- **Optimized Rendering**: GPU-accelerated with proper resource disposal
+- **Fully Responsive**: Adapts seamlessly to all screen sizes
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 14+ with App Router
+- **Language**: TypeScript
+- **UI Framework**: React
+- **3D Graphics**: Three.js
+- **Animations**: GSAP
+- **Styling**: CSS Modules + Tailwind CSS
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18.17 or later
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Add Your Video
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Place your hero video at `public/hero-video.mp4` (MP4 format, 1-2 MB recommended).
 
-## Learn More
+## 📝 Customization
 
-To learn more about Next.js, take a look at the following resources:
+### Update Hero Text
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Edit `src/components/VideoIntro.tsx`:
+```typescript
+<span className={styles.firstName}>Your Name</span>
+<span className={styles.lastName}>Your Title</span>
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Update Portfolio Projects
 
-## Deploy on Vercel
+Edit `src/components/PortfolioSection.tsx` and modify the `defaultProjects` array.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📱 Responsive Design
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Fully responsive across all devices with CSS Module styling.
+
+## 🔧 Build & Deploy
+
+```bash
+npm run build    # Production build
+npm start        # Start production server
+npm run lint     # Run ESLint
+```
+
+## 📄 License
+
+Personal portfolio project.
+
+---
+
+**Add your video to `public/hero-video.mp4` to get started!**

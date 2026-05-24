@@ -1,0 +1,242 @@
+.section {
+  position: relative;
+  width: 100%;
+  min-height: auto;
+  background: linear-gradient(180deg, #0f0f0f 0%, #1a1a1a 50%, #0f0f0f 100%);
+  padding: 80px 40px;
+  z-index: 100;
+}
+
+.container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: clamp(36px, 6vw, 56px);
+  font-weight: 900;
+  color: white;
+  margin-bottom: 60px;
+  text-align: center;
+  letter-spacing: -1px;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #dc3545 0%, #ff4757 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.blogCard {
+  background: linear-gradient(135deg, rgba(220, 53, 69, 0.05) 0%, rgba(23, 162, 184, 0.05) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.blogCard:hover {
+  border-color: rgba(220, 53, 69, 0.5);
+  background: linear-gradient(135deg, rgba(220, 53, 69, 0.1) 0%, rgba(23, 162, 184, 0.1) 100%);
+  transform: translateY(-8px);
+  box-shadow: 0 20px 60px rgba(220, 53, 69, 0.2);
+}
+
+.blogHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.blogIcon {
+  font-size: 28px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.blogCard h5 {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.excerpt {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  margin: 0 0 20px 0;
+  flex-grow: 1;
+}
+
+.blogMeta {
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 15px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.readMore {
+  color: #dc3545;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.readMore:hover {
+  color: #ff4757;
+  transform: translateX(5px);
+}
+
+/* All Blogs Section */
+.allBlogs {
+  text-align: center;
+  padding: 40px;
+  background: linear-gradient(135deg, rgba(220, 53, 69, 0.05) 0%, rgba(23, 162, 184, 0.05) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  margin-top: 40px;
+}
+
+.allBlogs p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 20px 0;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 14px 36px;
+  background: linear-gradient(135deg, #dc3545 0%, #c41f3a 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(220, 53, 69, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ctaButton:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(220, 53, 69, 0.5);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .section {
+    padding: 60px 30px;
+  }
+
+  .blogGrid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 50px 20px;
+  }
+
+  .sectionTitle {
+    margin-bottom: 40px;
+  }
+
+  .blogGrid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .blogCard {
+    padding: 25px;
+  }
+
+  .blogCard h5 {
+    font-size: 16px;
+  }
+
+  .excerpt {
+    font-size: 13px;
+  }
+
+  .allBlogs {
+    padding: 30px;
+  }
+
+  .allBlogs p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 40px 15px;
+  }
+
+  .sectionTitle {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .blogGrid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .blogCard {
+    padding: 20px;
+  }
+
+  .blogHeader {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .blogCard h5 {
+    font-size: 15px;
+  }
+
+  .blogMeta {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .allBlogs {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .ctaButton {
+    padding: 12px 28px;
+    font-size: 12px;
+  }
+}

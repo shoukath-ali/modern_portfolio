@@ -1,0 +1,348 @@
+.section {
+  position: relative;
+  width: 100%;
+  background: #0f0f0f;
+  padding: 80px 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 700;
+  color: white;
+  margin: 0 0 16px 0;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.6);
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Two Column Layout */
+.contactWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Form Section */
+.formSection {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.01) 100%);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.formTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 30px 0;
+  letter-spacing: -0.3px;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.input,
+.textarea {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #dc3545;
+  background: rgba(220, 53, 69, 0.05);
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submitBtn {
+  padding: 14px 32px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+.submitBtn:hover {
+  background: #c41f3a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(220, 53, 69, 0.3);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.successMsg {
+  color: #4ade80;
+  font-size: 13px;
+  margin: 0;
+  margin-top: 10px;
+}
+
+/* Info Section */
+.infoSection {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0.01) 100%);
+  border: 1px solid rgba(220, 53, 69, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+}
+
+.infoTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 30px 0;
+  letter-spacing: -0.3px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+.infoItem {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+  align-items: flex-start;
+}
+
+.infoItem:last-of-type {
+  margin-bottom: 0;
+}
+
+.infoIcon {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  background: rgba(220, 53, 69, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba(220, 53, 69, 0.2);
+}
+
+.infoItem h5 {
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.2px;
+}
+
+.infoItem p {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.infoItem a {
+  color: #dc3545;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.infoItem a:hover {
+  color: #ff6b7a;
+  text-decoration: underline;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(220, 53, 69, 0.2);
+  justify-content: center;
+}
+
+.socialLink {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 2px solid rgba(220, 53, 69, 0.4);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  color: #dc3545;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.socialLink:hover {
+  background: #dc3545;
+  color: white;
+  border-color: #dc3545;
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(220, 53, 69, 0.3);
+}
+
+.socialLink:hover .icon {
+  fill: white;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .contactWrapper {
+    gap: 40px;
+  }
+
+  .formSection,
+  .infoSection {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 20px;
+  }
+
+  .contactWrapper {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .formSection,
+  .infoSection {
+    padding: 28px;
+  }
+
+  .formTitle,
+  .infoTitle {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .infoItem {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 40px 16px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .contactWrapper {
+    gap: 30px;
+  }
+
+  .formSection,
+  .infoSection {
+    padding: 20px;
+  }
+
+  .formTitle,
+  .infoTitle {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .input,
+  .textarea {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  .submitBtn {
+    padding: 12px 24px;
+    font-size: 12px;
+  }
+
+  .infoItem {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .infoIcon {
+    width: 36px;
+    height: 36px;
+    font-size: 20px;
+  }
+
+  .infoItem h5 {
+    font-size: 13px;
+  }
+
+  .infoItem p {
+    font-size: 12px;
+  }
+
+  .socialLinks {
+    gap: 8px;
+  }
+
+  .socialLink {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+}

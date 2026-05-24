@@ -1,0 +1,9 @@
+export { VideoIntro } from './VideoIntro';
+export { CinematicLayer } from './CinematicLayer';
+export { AboutSection } from './AboutSection';
+export { PortfolioSection } from './PortfolioSection';
+export { SkillsSection } from './SkillsSection';
+export { ExperienceSection } from './ExperienceSection';
+export { CertificationsSection } from './CertificationsSection';
+export { BlogSection } from './BlogSection';
+export { ContactSection } from './ContactSection';
