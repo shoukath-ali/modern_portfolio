@@ -4,9 +4,9 @@
  */
 
 export const SITE_CONFIG = {
-  title: 'Shoukath Ali - Data Engineer & AI Architect',
-  description: 'Portfolio showcasing data engineering, AI, and software development projects',
-  author: 'Shoukath Ali',
+  title: 'Ali - AI/Data/Software Engineer',
+  description: 'Portfolio showcasing data engineering, BI, AI and scalable systems',
+  author: 'Ali',
   ogImage: '/og-image.png',
   twitterHandle: '@shoukath_ali',
 } as const;
@@ -29,10 +29,10 @@ export const BREAKPOINTS = {
 export const COLORS = {
   primary: '#dc3545',
   primaryDark: '#c41f3a',
-  background: '#0f0f0f',
+  background: '#000000',
   foreground: '#f5f5f5',
   textLight: '#b0b0b0',
-  border: '#2a2a2a',
+  border: '#1a1a1a',
   accentBlue: '#17a2b8',
 } as const;
 

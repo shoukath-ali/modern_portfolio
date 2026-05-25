@@ -102,7 +102,7 @@ export const CertificationsSection: React.FC = () => {
   }, []);
 
   return (
-    <section className={styles.section}>
+    <div className={`${styles.section} w-full`}>
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className={styles.title}>🏆 My Badges</h2>
@@ -151,7 +151,7 @@ export const CertificationsSection: React.FC = () => {
           ))}
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

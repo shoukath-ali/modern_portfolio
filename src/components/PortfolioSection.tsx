@@ -167,7 +167,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
   }, [projects]);
 
   return (
-    <section className={styles.section} id="portfolio">
+    <div className={`${styles.section} w-full`} id="portfolio">
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className={styles.title}>
@@ -282,7 +282,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
           </div>
         )}
       </div>
-    </section>
+    </div>
   );
 };
 

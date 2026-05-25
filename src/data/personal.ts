@@ -6,13 +6,13 @@
 import type { PersonalInfo, SocialLink, NavLink } from '@/types';
 
 export const personalInfo: PersonalInfo = {
-  firstName: 'Shoukath',
-  lastName: 'Ali',
-  title: 'DATA ENGINEER & AI ARCHITECT',
+  firstName: 'Ali',
+  lastName: '',
+  title: 'AI/Data/Software — building reliable Data, BI, AI and scalable systems',
   subtitle: 'Building scalable data systems, GenAI solutions, and intelligent architectures',
   bio: 'Experienced data engineer and AI architect with proven expertise in designing and implementing scalable data systems, GenAI solutions, and intelligent architectures. Passionate about leveraging data and AI to solve complex business problems.',
-  email: 'heyshoukath@gmail.com',
-  phone: '+1 (930) 444-0530',
+  email: 'shoukath.job@gmail.com',
+  phone: '+1 (415) 610-8027',
   location: 'United States',
   socials: [
     {
@@ -22,7 +22,7 @@ export const personalInfo: PersonalInfo = {
     },
     {
       name: 'LinkedIn',
-      url: 'https://linkedin.com/in/shoukath-ali-b6650576',
+      url: 'https://linkedin.com/in/shoukath777',
       icon: 'linkedin',
     },
     {
@@ -32,7 +32,7 @@ export const personalInfo: PersonalInfo = {
     },
     {
       name: 'Email',
-      url: 'mailto:heyshoukath@gmail.com',
+      url: 'mailto:shoukath.job@gmail.com',
       icon: 'email',
     },
   ],

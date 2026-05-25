@@ -42,7 +42,7 @@ export const BlogSection: React.FC = () => {
   ];
 
   return (
-    <section className={styles.section}>
+    <div className={`${styles.section} w-full`}>
       <div className={styles.container}>
         <h2 className={styles.sectionTitle}>
           Latest <span className={styles.highlight}>Blogs</span>
@@ -81,7 +81,7 @@ export const BlogSection: React.FC = () => {
           </a>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

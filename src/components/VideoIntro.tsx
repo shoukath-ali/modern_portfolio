@@ -3,12 +3,15 @@
 import React, { useRef, useEffect, useState } from 'react';
 import gsap from 'gsap';
 import styles from './VideoIntro.module.css';
+import { personalInfo } from '@/data/personal';
 
 interface VideoIntroProps {
   onScrollClick?: () => void;
+  isActive?: boolean;
+  onSlideChange?: (isActive: boolean) => void;
 }
 
-export const VideoIntro: React.FC<VideoIntroProps> = ({ onScrollClick }) => {
+export const VideoIntro: React.FC<VideoIntroProps> = ({ onScrollClick, isActive = true, onSlideChange }) => {
   const videoRef = useRef<HTMLVideoElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -34,6 +37,20 @@ export const VideoIntro: React.FC<VideoIntroProps> = ({ onScrollClick }) => {
 
     return () => clearTimeout(timer);
   }, []);
+
+  // Stop audio when leaving hero section
+  useEffect(() => {
+    if (!isActive && videoRef.current) {
+      videoRef.current.pause();
+      videoRef.current.currentTime = 0;
+      setIsPlaying(false);
+    } else if (isActive && videoRef.current && !videoRef.current.paused === false) {
+      // Resume when coming back to hero
+      videoRef.current.play().catch(err => {
+        console.warn('Audio playback resume error:', err);
+      });
+    }
+  }, [isActive]);
 
   useEffect(() => {
     // Fade in animation on mount
@@ -137,15 +154,15 @@ export const VideoIntro: React.FC<VideoIntroProps> = ({ onScrollClick }) => {
 
       {/* Content overlay */}
       <div ref={contentRef} className={styles.content}>
-        <div className={styles.tagline}>DATA ENGINEER & AI ARCHITECT</div>
-        
+        <div className={styles.tagline}>{personalInfo.title.toUpperCase()}</div>
+
         <h1 className={styles.name}>
-          <span className={styles.firstName}>Shoukath</span>
-          <span className={styles.lastName}>Ali</span>
+          <span className={styles.firstName}>{personalInfo.firstName}</span>
+          {personalInfo.lastName && <span className={styles.lastName}>{personalInfo.lastName}</span>}
         </h1>
-        
+
         <p className={styles.subtitle}>
-          Building scalable data systems, GenAI solutions, and intelligent architectures
+          {personalInfo.subtitle}
         </p>
       </div>
 

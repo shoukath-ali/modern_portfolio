@@ -7,3 +7,4 @@ export { ExperienceSection } from './ExperienceSection';
 export { CertificationsSection } from './CertificationsSection';
 export { BlogSection } from './BlogSection';
 export { ContactSection } from './ContactSection';
+export { SlideshowNav } from './SlideshowNav';

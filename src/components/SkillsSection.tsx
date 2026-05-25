@@ -24,7 +24,7 @@ const skills = {
 
 export const SkillsSection: React.FC = () => {
   return (
-    <section className={styles.section}>
+    <div className={`${styles.section} w-full`}>
       <div className={styles.container}>
         <div className={styles.header}>
           <h2 className={styles.title}>
@@ -53,7 +53,7 @@ export const SkillsSection: React.FC = () => {
           ))}
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

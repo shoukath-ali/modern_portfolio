@@ -1,0 +1,214 @@
+/* ── Side arrows ── */
+.arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 50;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.35);
+  color: rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  backdrop-filter: blur(8px);
+  transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: all;
+}
+
+.prev { left: 18px; }
+.next { right: 18px; }
+
+.arrow:hover:not(.disabled) {
+  color: rgba(255, 255, 255, 0.85);
+  border-color: rgba(220, 53, 69, 0.5);
+  background: rgba(0, 0, 0, 0.6);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.arrow:active:not(.disabled) {
+  transform: translateY(-50%) scale(0.94);
+}
+
+.arrow.disabled {
+  opacity: 0.15;
+  cursor: not-allowed;
+}
+
+.arrow svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Progress dots ── */
+.progressContainer {
+  position: fixed;
+  bottom: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  z-index: 50;
+  padding: 10px 18px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  opacity: 0.35;
+  transition: opacity 0.3s ease;
+  pointer-events: all;
+}
+
+.progressContainer:hover {
+  opacity: 1;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.dot:hover {
+  background: rgba(220, 53, 69, 0.4);
+  border-color: rgba(220, 53, 69, 0.6);
+  transform: scale(1.25);
+}
+
+.dot.active {
+  width: 20px;
+  border-radius: 4px;
+  background: #dc3545;
+  border-color: #dc3545;
+  box-shadow: 0 0 8px rgba(220, 53, 69, 0.5);
+}
+
+/* ── Slide counter ── */
+.slideCounter {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.35);
+  font-weight: 500;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+  z-index: 50;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 1px;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.slideCounter:hover {
+  opacity: 1;
+}
+
+.current {
+  color: rgba(220, 53, 69, 0.8);
+  font-weight: 700;
+}
+
+.separator {
+  margin: 0 4px;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.total {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* ── Help tooltip ── */
+.helpTooltip {
+  position: fixed;
+  bottom: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(10px);
+  z-index: 50;
+  pointer-events: none;
+  animation: tooltipFadeIn 0.4s ease 0.3s both;
+}
+
+@keyframes tooltipFadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(8px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.helpText {
+  margin: 0;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.kbd {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: monospace;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .arrow {
+    width: 34px;
+    height: 34px;
+  }
+  .prev { left: 10px; }
+  .next { right: 10px; }
+
+  .progressContainer {
+    bottom: 28px;
+    padding: 8px 14px;
+    gap: 8px;
+  }
+
+  .slideCounter {
+    top: 1rem;
+    right: 1rem;
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .helpTooltip {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .arrow {
+    width: 30px;
+    height: 30px;
+  }
+  .arrow svg {
+    width: 14px;
+    height: 14px;
+  }
+  .prev { left: 6px; }
+  .next { right: 6px; }
+}
